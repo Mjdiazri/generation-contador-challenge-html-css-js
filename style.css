@@ -1,0 +1,38 @@
+*{
+    box-sizing: content-box;
+    margin: 5;
+    padding: 5;
+    font-family: fantasy;
+}
+
+body {
+  background-color: #1a1a2e;
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+.divisor1{
+    background-color: #778bc2;
+    border-radius: 2px;
+    padding: 10px;
+    max-width: 50px;
+    width: 50%;
+    color: #bea6a6;
+    display: flexbox;
+
+}
+
+h1{
+    color: rgb(199, 208, 206);
+}
+
+.divisor2{
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+}
+
+
+
