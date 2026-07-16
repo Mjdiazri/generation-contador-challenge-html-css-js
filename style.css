@@ -45,7 +45,7 @@ h2{
     color: white;
     background-color:  rgba(20, 1, 15, 0.874);
     border-radius: 160px;
-    
+    border: solid rgba(20, 1, 15, 0.874) 2px;
 }
 
 #botones{
